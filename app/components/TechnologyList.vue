@@ -14,9 +14,9 @@
       </div>
     </div>
 
-    <p v-if="floor.length" class="mt-[0.95rem] font-serif text-[0.95rem] leading-snug text-muted italic">
+    <!-- <p v-if="floor.length" class="mt-[0.95rem] font-serif text-[0.95rem] leading-snug text-muted italic">
       {{ floor.join(', ') }}. Still the floor. They just don't need a logo.
-    </p>
+    </p> -->
   </section>
 </template>
 

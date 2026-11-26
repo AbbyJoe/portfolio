@@ -23,8 +23,9 @@
             Before Midddleman, I spent years building financial software at <a href="https://advansio.com" class="group/mark inline-flex translate-y-[0.06em] rounded-sm" target="_blank" rel="noopener noreferrer"><img src="/images/advansio-logo.png" alt="" class="h-[1.15em] w-auto object-contain transition duration-200 group-hover/mark:scale-110"><span class="sr-only">Advansio (opens in a new tab)</span></a>, 
              from internet banking solutions that help people make payments and manage their everyday transactions, to agency banking platforms that help businesses serve customers, process payments, and bring financial services closer to their communities.
           </p>
-          <p class="m-0 mt-3">
-            I'm naturally curious about how things work. One question often leads to five more, and before I know it, I'm deep into figuring something out. I enjoy building things, but I'm just as interested in what happens beneath the surface, how services communicate, how systems handle data and scale, and how all the moving parts come together to make software work reliably. For me, it's never just about what people see; it's about understanding the whole picture.          </p>
+          <!-- <p class="m-0 mt-3">
+            I'm naturally curious about how things work. One question often leads to five more, and before I know it, I'm deep into figuring something out. I enjoy building things, but I'm just as interested in what happens beneath the surface, how services communicate, how systems handle data and scale, and how all the moving parts come together to make software work reliably. For me, it's never just about what people see; it's about understanding the whole picture.
+          </p> -->
         </div>
         <!-- <div data-reveal>
           <a
@@ -76,7 +77,7 @@
       <section data-reveal class="mt-12" aria-labelledby="loves-heading">
         <h2 id="loves-heading" class="m-0 font-display text-[1.2rem] font-[450] tracking-[-0.03em] text-heading sm:text-[1.35rem]">What I love</h2>
         <p class="mt-4 font-serif text-[0.9375rem] leading-relaxed font-[450] text-pretty sm:text-[1.05rem]">
-          When I’m not building, I enjoy getting outside, exploring nature 🌲, taking long walks, and finding quiet places to unwind ⛰️. I also enjoy playing the piano 🎹, traveling ✈️, and lately, picking up videography and cinematography, learning to tell stories through a camera. My favourite trips are the ones that end somewhere peaceful, surrounded by nature, where I can slow down and take it all in.
+          When I’m not building, I'm outside, exploring nature 🌲, taking walks, and finding quiet places to unwind ⛰️. I also enjoy playing the piano 🎹, traveling ✈️, and lately, I picked up videography and cinematography, learning how to tell stories through the camera.
         </p>
       </section>
 
