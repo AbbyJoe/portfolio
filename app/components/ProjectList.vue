@@ -1,5 +1,5 @@
 <template>
-  <section class="mt-12 border-t border-line pt-8 sm:mt-14" aria-labelledby="projects-heading">
+  <section class="mt-12 pt-8 sm:mt-14" aria-labelledby="projects-heading">
     <h2 id="projects-heading" data-reveal class="font-display text-[1.0625rem] font-[560] tracking-[-0.02em] text-heading">
       Some of the things I've worked on
     </h2>
