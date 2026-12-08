@@ -105,6 +105,7 @@ const year = new Date().getFullYear()
 const reads: { title: string, href?: string }[] = [
   {
     title: 'Beyond the Marketplace: Engineering the Infrastructure for Cross-Border Trade.',
+    href: 'https://medium.com/@arigbedeabiodun/beyond-the-marketplace-engineering-the-infrastructure-for-cross-border-trade-98c77b0fa5e6?sharedUserId=arigbedeabiodun',
   },
   {
     title: 'That Moment When Everything Connects.',
