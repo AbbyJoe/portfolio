@@ -4,7 +4,7 @@
     <main id="content" tabindex="-1" class="mx-auto w-full max-w-160 px-5 pt-8 pb-24 outline-none transition-[opacity,scale,filter] duration-1300 ease-[cubic-bezier(0.2,0.7,0.2,1)] in-data-[intro=play]:scale-[0.9] in-data-[intro=play]:opacity-0 in-data-[intro=play]:blur-sm sm:px-6 sm:pt-12 sm:pb-28">
       <header data-reveal>
         <HeaderTelemetry />
-        <h1 class="mt-10 mb-0 font-display text-[1.75rem] leading-[1.08] font-[450] tracking-[-0.03em] text-balance text-heading min-[380px]:text-[2.05rem] sm:mt-14 sm:text-[2.5rem]">
+        <h1 class="mt-10 mb-0 font-sans text-[1.85rem] leading-[1.12] font-medium tracking-[-0.03em] text-balance text-heading min-[380px]:text-[2.1rem] sm:mt-14 sm:text-[2.35rem]">
           Abiodun Arigbede
         </h1>
       </header>
@@ -13,9 +13,9 @@
         <!-- <p data-reveal class="m-0 font-serif text-[1.05rem] leading-[1.45] font-[450] tracking-[-0.02em] text-pretty text-ink italic sm:text-[1.25rem] sm:leading-[1.35] lg:text-[1.35rem]">
           Naturally curious about how things work, I enjoy building things, and have a habit of asking one question that leads to five more. Most days, you'll find me somewhere between writing code, figuring out a problem, or exploring an idea that caught my attention.
         </p> -->
-        <div data-reveal class="mt-4 font-serif text-[0.9375rem] leading-[1.65] font-[430] text-pretty text-ink sm:text-base sm:leading-[1.6]">
+        <div data-reveal class="mt-4 font-sans text-base leading-[1.65] font-normal tracking-[-0.011em] text-pretty text-ink">
           <p class="m-0">
-            I'm a Frontend/Product Engineer and technical leader at 
+            I'm a Senior Frontend & Product Engineer and Technical Leader at 
             <a href="https://www.midddleman.com/" class="group/mark ml-[0.28em] inline-flex translate-y-[0.06em] rounded-sm" target="_blank" rel="noopener noreferrer"><img src="/images/midddleman-logo.png" alt="" class="size-[1.05em] rounded-[3px] object-contain transition duration-200 group-hover/mark:scale-110"><span class="sr-only">Midddleman (opens in a new tab)</span></a> Midddleman,
             where we’re making it easier for African businesses to import seamlessly from China. We’re building technology to make the whole process feel a lot less complicated.
           </p>
@@ -48,16 +48,16 @@
       <ProjectList />
 
       <section data-reveal class="mt-12" aria-labelledby="notes-heading">
-        <h2 id="notes-heading" class="m-0 font-display text-[1.2rem] font-[450] tracking-[-0.03em] text-heading sm:text-[1.35rem]">A few reads</h2>
+        <h2 id="notes-heading" class="m-0 font-sans text-[1.2rem] leading-snug font-medium tracking-[-0.02em] text-heading">A few reads</h2>
         <ol class="mt-4 list-none border-t border-line p-0">
           <li v-for="(read, index) in reads" :key="read.title" class="grid grid-cols-[1.6rem_minmax(0,1fr)] items-start gap-x-3 gap-y-2 border-b border-line py-3.5 last:border-b-0 sm:flex sm:items-baseline sm:py-[0.85rem]">
-            <span class="pt-1 font-sans text-[0.72rem] font-[560] tracking-[0.04em] text-glint sm:w-[1.6rem] sm:shrink-0 sm:pt-0">{{ readNumber(index) }}</span>
-            <span class="font-serif text-[0.98rem] leading-snug font-[450] text-pretty sm:min-w-0 sm:flex-1 sm:text-[1.05rem]">{{ read.title }}</span>
+            <span class="pt-1 font-sans text-[0.75rem] font-medium tracking-[0.04em] text-glint sm:w-[1.6rem] sm:shrink-0 sm:pt-0">{{ readNumber(index) }}</span>
+            <span class="font-sans text-base leading-snug font-normal tracking-[-0.011em] text-pretty sm:min-w-0 sm:flex-1">{{ read.title }}</span>
             <span v-if="!read.href" class="col-start-2 w-fit rounded-full border border-line px-2 py-0.5 font-sans text-[0.66rem] tracking-[0.06em] text-muted uppercase sm:col-auto sm:shrink-0">Coming soon</span>
             <a
               v-else
               :href="read.href"
-              class="group/read col-start-2 inline-flex w-fit items-center gap-1 font-sans text-[0.75rem] tracking-[0.04em] text-glint no-underline transition duration-200 hover:text-heading sm:col-auto sm:shrink-0"
+              class="group/read col-start-2 inline-flex w-fit items-center gap-1 font-sans text-[0.8125rem] font-medium tracking-[0.01em] text-glint no-underline transition duration-200 hover:text-heading sm:col-auto sm:shrink-0"
               :target="external(read.href) ? '_blank' : undefined"
               :rel="external(read.href) ? 'noopener noreferrer' : undefined"
             >
@@ -75,15 +75,15 @@
       <SocialLinks />
 
       <section data-reveal class="mt-12" aria-labelledby="loves-heading">
-        <h2 id="loves-heading" class="m-0 font-display text-[1.2rem] font-[450] tracking-[-0.03em] text-heading sm:text-[1.35rem]">What I love</h2>
-        <p class="mt-4 font-serif text-[0.9375rem] leading-relaxed font-[450] text-pretty sm:text-[1.05rem]">
-          When I’m not building, I'm outside, exploring nature 🌲, taking walks, and finding quiet places to unwind ⛰️. I also enjoy playing the piano 🎹, traveling ✈️, and lately, I picked up videography and cinematography, learning how to tell stories through the camera.
+        <h2 id="loves-heading" class="m-0 font-sans text-[1.2rem] leading-snug font-medium tracking-[-0.02em] text-heading">What I love</h2>
+        <p class="mt-4 font-sans text-base leading-[1.65] font-normal tracking-[-0.011em] text-pretty">
+          When I’m not building, I'm outside, exploring nature, taking walks, and finding quiet places to unwind. I also enjoy playing the piano, traveling, and lately, I picked up videography and cinematography, learning how to tell stories through the camera.
         </p>
       </section>
 
       <footer data-reveal class="mt-16 border-t border-line pt-6">
         <!-- <p class="m-0 font-serif text-base text-muted italic">Still getting carried away.</p> -->
-        <div class="mt-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 font-sans text-[0.78rem] tracking-[0.02em] text-muted">
+        <div class="mt-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 font-sans text-[0.8125rem] tracking-[0.01em] text-muted">
           <p class="m-0 inline-flex items-center gap-1.5">
             <svg class="size-3 text-[#e5484d]" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4 6.9 4c2.2 0 3.7 1.2 5.1 3 1.4-1.8 2.9-3 5.1-3 3.9 0 6 4.2 4.5 7.7C19.5 16.4 12 21 12 21Z" fill="currentColor" />

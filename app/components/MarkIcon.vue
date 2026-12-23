@@ -56,7 +56,7 @@
 
       <template v-else-if="mark.kind === 'csharp'">
         <rect x="2.4" y="3.2" width="19.2" height="17.6" rx="3.2" stroke="currentColor" stroke-width="1.5" />
-        <text x="12" y="15.7" text-anchor="middle" fill="currentColor" font-size="8.2" font-weight="700" font-family="Inter Variable, Inter, sans-serif">C#</text>
+        <text x="12" y="15.7" text-anchor="middle" fill="currentColor" font-size="8.2" font-weight="700" font-family="Onest Variable, Onest, sans-serif">C#</text>
       </template>
 
       <text
@@ -67,12 +67,12 @@
         fill="currentColor"
         font-size="12"
         font-weight="650"
-        font-family="Inter Variable, Inter, sans-serif"
+        font-family="Onest Variable, Onest, sans-serif"
       >in</text>
 
       <template v-else>
         <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6" />
-        <text x="12" y="16" text-anchor="middle" fill="currentColor" font-size="11" font-family="Inter Variable, Inter, sans-serif">
+        <text x="12" y="16" text-anchor="middle" fill="currentColor" font-size="11" font-family="Onest Variable, Onest, sans-serif">
           {{ mark.letter }}
         </text>
       </template>

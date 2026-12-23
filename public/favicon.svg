@@ -1,4 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="7" fill="#171717"/>
-  <path fill="#fafaf9" d="M16.1 7.2 8.2 24.8h3.05l1.45-3.7h6.6l1.45 3.7h3.05L16.1 7.2Zm0 6.15 2.15 5.35h-4.3l2.15-5.35Z"/>
+  <defs>
+    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="40">
+      <rect width="40" height="40" fill="#fff"/>
+      <path transform="rotate(-24 19 21)" d="M37.5 21A18.5 5.4 0 0 1 .5 21" stroke="#000" stroke-width="5"/>
+    </mask>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="#17171a"/>
+  <g transform="translate(1.6 .4) scale(.73)">
+    <path transform="rotate(-24 19 21)" d="M.5 21A18.5 5.4 0 0 1 37.5 21" stroke="#5f7fc4" stroke-width="2.3"/>
+    <g mask="url(#gap)" stroke="#f7f5f1" stroke-width="5">
+      <circle cx="19" cy="21" r="10"/>
+      <path d="M29 21v12.5"/>
+    </g>
+    <path transform="rotate(-24 19 21)" d="M37.5 21A18.5 5.4 0 0 1 .5 21" stroke="#8fb2ff" stroke-width="2.3"/>
+    <circle cx="35.9" cy="13.5" r="3.4" fill="#bcd2ff"/>
+  </g>
 </svg>

@@ -1,14 +1,8 @@
 <template>
   <div class="flex items-center justify-between gap-4 font-mono text-[0.66rem] tracking-[0.18em] text-muted uppercase">
-    <a href="https://abiodun.space" class="group/orbit inline-flex items-center gap-2.5 text-inherit no-underline transition duration-200 hover:text-heading">
-      <span class="relative grid size-5 place-items-center" aria-hidden="true">
-        <span class="absolute inset-0 rounded-full border border-white/20 transition duration-300 group-hover/orbit:border-[#8fb2ff]/60 light:border-black/20 light:group-hover/orbit:border-accent/50" />
-        <span class="size-1.5 rounded-full bg-heading shadow-[0_0_8px_rgba(143,178,255,0.8)] light:shadow-none" />
-        <span class="absolute inset-0 animate-[spin_6s_linear_infinite] group-hover/orbit:animate-[spin_1.6s_linear_infinite]">
-          <span class="absolute -top-0.5 left-1/2 size-1 -translate-x-1/2 rounded-full bg-[#8fb2ff] light:bg-accent" />
-        </span>
-      </span>
-      <span class="normal-case tracking-[0.08em]">abiodun.space</span>
+    <a href="https://abiodun.space" aria-label="Abby, Abiodun Arigbede, home" class="inline-flex items-center gap-2.5 text-inherit no-underline transition duration-200 hover:text-heading">
+      <WordMark class="h-11 w-auto text-heading" />
+      <!-- <span class="normal-case tracking-[0.08em]">abiodun.space</span> -->
     </a>
 
     <div class="flex items-center gap-4">

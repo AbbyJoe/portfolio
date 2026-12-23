@@ -15,7 +15,7 @@
           Now arriving
         </p>
         <p
-          class="mt-4 mb-0 font-display text-[clamp(2.6rem,9vw,6rem)] leading-none font-[450] text-[#f7f5f1] transition-all duration-1400 ease-[cubic-bezier(0.2,0.7,0.2,1)]"
+          class="mt-4 mb-0 font-sans text-[clamp(2.6rem,9vw,6rem)] leading-none font-medium text-[#f7f5f1] transition-all duration-1400 ease-[cubic-bezier(0.2,0.7,0.2,1)]"
           :class="stage === 'warp' ? 'scale-[0.94] tracking-[0.35em] opacity-0 blur-md' : 'scale-100 tracking-[-0.03em] opacity-100 blur-0'"
         >
           Abiodun Arigbede

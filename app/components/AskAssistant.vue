@@ -38,11 +38,11 @@
           <AssistantPlanet class="size-10" />
           <span class="min-w-0">
             <span id="assistant-heading" class="block text-[0.92rem] font-medium tracking-[-0.01em]">Ask Abby</span>
-            <span v-if="mode === 'chat'" class="mt-0.5 flex items-center gap-1.5 text-[0.74rem] text-white/55 light:text-black/55">
-              <span class="size-1.5 rounded-full bg-[#8fb2ff] shadow-[0_0_6px_#8fb2ff]" aria-hidden="true" />
-              In orbit · answers from this page
+            <span v-if="mode === 'chat'" class="mt-0.5 flex items-center gap-1.5 text-[0.75rem] leading-snug text-white/55 light:text-black/55">
+              <span class="size-1.5 shrink-0 rounded-full bg-[#8fb2ff] shadow-[0_0_6px_#8fb2ff]" aria-hidden="true" />
+              <span class="truncate">In orbit · answers from this page</span>
             </span>
-            <span v-else class="mt-0.5 block truncate text-[0.76rem] text-white/55 light:text-black/55">Curious? Ask about his work</span>
+            <span v-else class="mt-0.5 block truncate text-[0.75rem] leading-snug text-white/55 light:text-black/55">Curious? Ask about his work</span>
           </span>
         </button>
         <button
@@ -69,7 +69,7 @@
 
           <div v-if="mode !== 'chat'" class="px-4 pt-4 pb-4">
             <p class="m-0 font-mono text-[0.68rem] tracking-[0.08em] text-white/45 uppercase light:text-black/45">7+ projects · 5+ years · instant replies</p>
-            <p class="mt-2.5 mb-0 font-serif text-[1.05rem] leading-snug text-white/90 italic light:text-black/85">Ask what he builds, how he thinks, or which rabbit hole he's in.</p>
+            <p class="mt-2.5 mb-0 font-sans text-[0.98rem] leading-snug font-normal tracking-[-0.011em] text-white/90 light:text-black/85">Ask what he builds, how he thinks, or which rabbit hole he's in.</p>
             <button
               type="button"
               class="group/start mt-4 inline-flex cursor-pointer items-center gap-2 rounded-full border-0 bg-[#eef3ff] px-4 py-2 font-sans text-[0.84rem] font-medium text-[#121216] transition duration-200 hover:bg-white light:bg-accent light:text-white light:hover:bg-[#1f3266]"

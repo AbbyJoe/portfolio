@@ -1,6 +1,6 @@
 <template>
   <section data-reveal class="mt-12 border-t border-line pt-8 sm:mt-14" aria-labelledby="find-me-heading">
-    <h2 id="find-me-heading" class="font-display text-[1.0625rem] font-[560] tracking-[-0.02em] text-heading">
+    <h2 id="find-me-heading" class="font-sans text-[1.2rem] leading-snug font-medium tracking-[-0.02em] text-heading">
       Find me on
     </h2>
     <ul class="mt-4 flex list-none flex-wrap gap-2.5 p-0">
