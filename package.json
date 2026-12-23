@@ -12,7 +12,7 @@
   "dependencies": {
     "@fontsource-variable/onest": "^5.3.2",
     "@tailwindcss/vite": "^4.3.4",
-    "nuxt": "^4.5.0",
+    "nuxt": "^4.7.1",
     "simple-icons": "^16.36.0",
     "tailwindcss": "^4.3.4",
     "vue": "^3.5.40",
